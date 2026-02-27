@@ -5,12 +5,12 @@
     const importMap = {
       
         "react": async () => {
-          let pkg = await import("__mf__virtual/vite_remote__prebuild__react__prebuild__.js");
+          let pkg = await import("__mf__virtual/aws_vite_remote__prebuild__react__prebuild__.js");
             return pkg;
         }
       ,
         "react-dom": async () => {
-          let pkg = await import("__mf__virtual/vite_remote__prebuild__react_mf_2_dom__prebuild__.js");
+          let pkg = await import("__mf__virtual/aws_vite_remote__prebuild__react_mf_2_dom__prebuild__.js");
             return pkg;
         }
       
@@ -22,7 +22,7 @@
             version: "19.2.4",
             scope: ["default"],
             loaded: false,
-            from: "vite_remote",
+            from: "aws_vite_remote",
             async get () {
               if (false) {
                 throw new Error(`Shared module '${"react"}' must be provided by host`);
@@ -52,7 +52,7 @@
             version: "19.2.4",
             scope: ["default"],
             loaded: false,
-            from: "vite_remote",
+            from: "aws_vite_remote",
             async get () {
               if (false) {
                 throw new Error(`Shared module '${"react-dom"}' must be provided by host`);

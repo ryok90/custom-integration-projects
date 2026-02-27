@@ -1,5 +1,5 @@
 {
-  "name": "vite_webpack",
+  "name": "aws_vite_webpack",
   "version": "1.0.0",
   "scripts": {
     "build": "webpack --mode production",

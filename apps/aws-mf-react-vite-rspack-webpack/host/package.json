@@ -1,5 +1,5 @@
 {
-  "name": "vite-host",
+  "name": "aws-vite-host",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -29,8 +29,8 @@
     "vite": "^7.1.12"
   },
   "zephyr:dependencies": {
-    "vite_remote": "zephyr:vite_remote@*",
-    "vite_rspack": "zephyr:vite_rspack@*",
-    "vite_webpack": "zephyr:vite_webpack@*"
+    "aws_vite_remote": "zephyr:aws_vite_remote@*",
+    "aws_vite_rspack": "zephyr:aws_vite_rspack@*",
+    "aws_vite_webpack": "zephyr:aws_vite_webpack@*"
   }
 }

@@ -3,21 +3,21 @@ import react from '@vitejs/plugin-react';
 import { withZephyr, ModuleFederationOptions } from 'vite-plugin-zephyr';
 
 const mfConfig: ModuleFederationOptions = {
-  name: 'vite-host',
+  name: 'aws-vite-host',
   filename: 'remoteEntry.js',
   remotes: {
-    'vite_remote': {
-      name: 'vite_remote',
+    'aws_vite_remote': {
+      name: 'aws_vite_remote',
       entry: 'http://localhost:5174/remoteEntry.js',
       type: 'module',
     },
-    vite_webpack: {
-      name: 'vite_webpack',
+    aws_vite_webpack: {
+      name: 'aws_vite_webpack',
       entry: 'http://localhost:8080/remoteEntry.js',
       type: 'var',
     },
-    vite_rspack: {
-      name: 'vite_rspack',
+    aws_vite_rspack: {
+      name: 'aws_vite_rspack',
       entry: 'http://localhost:8081/remoteEntry.js',
       type: 'var',
     },

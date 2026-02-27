@@ -1,5 +1,5 @@
 {
-  "name": "vite_rspack",
+  "name": "aws_vite_rspack",
   "version": "1.0.0",
   "scripts": {
     "build": "cross-env NODE_ENV=production rspack build",

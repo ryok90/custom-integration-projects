@@ -38,10 +38,10 @@ This example consists of multiple applications:
 
 2. **Build all applications** (in order)
    ```bash
-   pnpm --filter=vite_remote build
-   pnpm --filter=vite_rspack build
-   pnpm --filter=vite_webpack build
-   pnpm --filter=vite-host build
+   pnpm --filter=aws_vite_remote build
+   pnpm --filter=aws_vite_rspack build
+   pnpm --filter=aws_vite_webpack build
+   pnpm --filter=aws-vite-host build
    ```
 
    Or use the convenience script:

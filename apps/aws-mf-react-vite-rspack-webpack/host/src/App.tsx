@@ -5,11 +5,11 @@ import { lazy } from 'react';
 import { Suspense } from 'react';
 import './App.css';
 //@ts-expect-error - Remote
-const RemoteButton = lazy(() => import('vite_remote/Button'));
+const RemoteButton = lazy(() => import('aws_vite_remote/Button'));
 //@ts-expect-error - Remote
-const WebpackImage = lazy(() => import('vite_webpack/Image'));
+const WebpackImage = lazy(() => import('aws_vite_webpack/Image'));
 //@ts-expect-error - Remote
-const RspackImage = lazy(() => import('vite_rspack/Image'));
+const RspackImage = lazy(() => import('aws_vite_rspack/Image'));
 
 function App() {
   return (

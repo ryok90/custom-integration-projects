@@ -69,7 +69,7 @@ module.exports = (_, argv) =>
 
     plugins: [
       new ModuleFederationPlugin({
-        name: 'vite_webpack',
+        name: 'aws_vite_webpack',
         filename: 'remoteEntry.js',
         exposes: {
           './Image': './src/Image',

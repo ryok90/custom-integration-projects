@@ -94,7 +94,7 @@ module.exports = withZephyr()({
   },
   plugins: [
     new rspack.container.ModuleFederationPlugin({
-      name: 'vite_rspack',
+      name: 'aws_vite_rspack',
       filename: 'remoteEntry.js',
       exposes: {
         './Image': './src/Image',

@@ -1,7 +1,7 @@
 import { init } from '@module-federation/runtime';
 
 init({
-  name: 'vite-host',
+  name: 'aws-vite-host',
   remotes: [],
 });
 

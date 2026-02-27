@@ -5,10 +5,10 @@
   "main": "index.js",
   "scripts": {
     "build": "pnpm build-webpack && pnpm build-rspack && pnpm build-remote && pnpm build-host",
-    "build-host": "pnpm --filter=vite-host build",
-    "build-remote": "pnpm --filter=vite_remote build",
-    "build-rspack": "pnpm --filter=vite_rspack build",
-    "build-webpack": "pnpm --filter=vite_webpack build"
+    "build-host": "pnpm --filter=aws-vite-host build",
+    "build-remote": "pnpm --filter=aws_vite_remote build",
+    "build-rspack": "pnpm --filter=aws_vite_rspack build",
+    "build-webpack": "pnpm --filter=aws_vite_webpack build"
   },
   "keywords": [],
   "author": "",

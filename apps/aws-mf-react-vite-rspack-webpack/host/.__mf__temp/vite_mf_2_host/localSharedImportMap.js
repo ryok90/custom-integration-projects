@@ -22,7 +22,7 @@
             version: "19.2.4",
             scope: ["default"],
             loaded: false,
-            from: "vite-host",
+            from: "aws-vite-host",
             async get () {
               if (false) {
                 throw new Error(`Shared module '${"react"}' must be provided by host`);
@@ -52,7 +52,7 @@
             version: "19.2.4",
             scope: ["default"],
             loaded: false,
-            from: "vite-host",
+            from: "aws-vite-host",
             async get () {
               if (false) {
                 throw new Error(`Shared module '${"react-dom"}' must be provided by host`);
@@ -80,24 +80,24 @@
     }
       const usedRemotes = [
                 {
-                  entryGlobalName: "vite_remote",
-                  name: "vite_remote",
+                  entryGlobalName: "aws_vite_remote",
+                  name: "aws_vite_remote",
                   type: "module",
                   entry: "http://localhost:5174/remoteEntry.js",
                   shareScope: "default",
                 }
           ,
                 {
-                  entryGlobalName: "vite_webpack",
-                  name: "vite_webpack",
+                  entryGlobalName: "aws_vite_webpack",
+                  name: "aws_vite_webpack",
                   type: "var",
                   entry: "http://localhost:8080/remoteEntry.js",
                   shareScope: "default",
                 }
           ,
                 {
-                  entryGlobalName: "vite_rspack",
-                  name: "vite_rspack",
+                  entryGlobalName: "aws_vite_rspack",
+                  name: "aws_vite_rspack",
                   type: "var",
                   entry: "http://localhost:8081/remoteEntry.js",
                   shareScope: "default",
